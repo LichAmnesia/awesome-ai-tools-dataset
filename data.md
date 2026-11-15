@@ -2570,6 +2570,7 @@
 | Sagen.ai | ![](https://www.futurepedia.io/s3/optimized-image/5Kmxl5XLEscGDW0HoU0Em1?format=auto&width=256) | 0 | [website](https://sagen.ai) | Customizable AI assistant for efficient digital task management. |
 | Sahara AI | ![](https://www.futurepedia.io/s3/optimized-image/mUV08sEnXFRfcFXKWNnQgT?format=auto&width=256) | 0 | [website](https://saharalabs.ai) | Decentralized AI network for secure, scalable knowledge monetization. |
 | SalesCloser AI | ![](https://www.futurepedia.io/s3/optimized-image/VyNXBT9WFtadHCtY1bqcSG?format=auto&width=256) | 0 | [website](https://salescloser.ai/) | AI-driven sales automation for personalized, multilingual interactions and CRM integration. |
+| Sammi | ![](https://sammiai.app/icon-512.png) |  | [website](https://sammiai.app/) | Android fictional-character text and voice chat with creative roleplay. |
 | Samplab | ![](https://www.futurepedia.io/s3/optimized-image/GxxQtoDHySymvbClS5zc0x?format=auto&width=256) | 20 | [website](https://samplab.com/) | The next evolution of sampling - Manipulate samples like never before |
 | Samwell AI | ![](https://www.futurepedia.io/s3/optimized-image/CJaoio6Mti0piYhK5Oyia6?format=auto&width=256) | 122 | [website](https://www.samwell.ai/) | AI-powered tool revolutionizes academic writing with advanced citations. |
 | Sanctum AI | ![](https://www.futurepedia.io/s3/optimized-image/2h3uGghOCKjClNIQ0XPLRw?format=auto&width=256) | 9 | [website](https://sanctum.ai/) | Local, private AI assistant ensuring encrypted data stays on your Mac. |
