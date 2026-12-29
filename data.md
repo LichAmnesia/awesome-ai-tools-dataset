@@ -1704,6 +1704,7 @@
 | Llm.report | ![](https://www.futurepedia.io/s3/optimized-image/5Kmxl5XLEscGDW0HoTzTrd?format=auto&width=256) | 17 | [website](https://llm.report/) | Optimize AI with real-time analytics, cost tracking, OpenAI integration. |
 | LLMStack | ![](https://www.futurepedia.io/s3/optimized-image/DHUCkkSkPgMvosDjHxArX1?format=auto&width=256) | 0 | [website](https://llmstack.ai) | Build, deploy AI apps easily; no-code, multi-model integration. |
 | LMQL | ![](https://www.futurepedia.io/s3/optimized-image/ByE9bOm8sgSPxvIIouOSaa?format=auto&width=256) | 33 | [website](https://lmql.ai/) | Natural language querying for large models. |
+| LobbyClip | ![](https://www.lobbyclip.com/images/lobbyclip-logo.webp) |  | [website](https://www.lobbyclip.com/) | Turns two photos into Hotel Lobby-style duo videos; paid generation with a limited trial, plus free photo-layout previews and PNG downloads. |
 | Localio | ![](https://www.futurepedia.io/s3/optimized-image/ByE9bOm8sgSPxvIIouMj9I?format=auto&width=256) | 37 | [website](https://localio.io) | Streamline client acquisition with smart, customizable marketing funnels. |
 | Loci | ![](https://www.futurepedia.io/s3/optimized-image/XtwYsgYgUwxM1Djj3czlxJ?format=auto&width=256) | 2 | [website](https://www.loci.ai/) | Revolutionizes 3D asset management with rapid, precise AI-driven tagging. |
 | Lockchain.ai | ![](https://www.futurepedia.io/s3/optimized-image/XtwYsgYgUwxM1Djj3czkAX?format=auto&width=256) | 0 | [website](https://lockchain.ai) | AI-driven cryptocurrency risk management and security platform. |
